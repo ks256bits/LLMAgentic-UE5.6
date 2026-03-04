@@ -1,5 +1,29 @@
-# Visual Studio 2015 user specific files
-.vs/
+# Visual Studio / Rider
+*.sln
+*.vcxproj*
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.filters
+*.ncb
+*.log
+*.vs
+.vscode/
+
+# Unreal Engine intermediate files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.pdb
+*.aps
+*.idb
+*.ipdb
+*.iobj
+
+# Keep only the actual model files in Resources (ignore temp files)
+Plugins/LLMAgentic/Resources/*.ggml*
 
 # Compiled Object files
 *.slo
